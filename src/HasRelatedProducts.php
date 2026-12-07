@@ -19,7 +19,6 @@ use Symbiote\GridFieldExtensions\GridFieldEditableColumns;
 /**
  * Can be applied to any Product to add the related product feature.
  *
- * @link https://github.com/dynamic/silverstripe-products/blob/4866c6a677d560fef4e7eee8b435f2b7533ff158/src/Extension/RelatedProductsDataExtension.php
  * @method ManyManyList<Product> RelatedProductsRelation()
  * @extends Extension<(Product & static)>
  */

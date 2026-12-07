@@ -8,21 +8,17 @@
         "related products"
     ],
     "require": {
-        "silvershop/core": "^6.0.0",
+        "silvershop/core": "^6.1.0",
         "silverstripe/cms": "^6.2.0"
     },
     "require-dev": {
-        "cambis/silverstan": "^2.1.8",
-        "squizlabs/php_codesniffer": "^3.0"
+        "cambis/silverstan": "^2.1.8@stable",
+        "phpstan/phpstan": "2.2.5",
+        "squizlabs/php_codesniffer": "^4"
     },
     "autoload": {
         "psr-4": {
             "AntonyThorpe\\SilverShopRelatedProducts\\": "src/"
-        }
-    },
-    "extra": {
-        "branch-alias": {
-            "dev-master": "3.*-dev"
         }
     },
     "license": "MIT",

@@ -1,8 +1,9 @@
 # SilverShop Related Products
 SilverShop submodule which allows you to specify related products for any Product
 
-[![Latest Stable Version](https://poser.pugx.org/antonythorpe/silvershop-relatedproducts/v/stable)](https://packagist.org/packages/antonythorpe/silvershop-relatedproducts)
 [![CI](https://github.com/antonythorpe/silvershop-relatedproducts/actions/workflows/ci.yml/badge.svg)](https://github.com/antonythorpe/silvershop-relatedproducts/actions/workflows/ci.yml)
+![PHPStan Level 5](https://img.shields.io/badge/phpstan%20level-5%20of%209-greenishyellow?style=flat-square&logo=php)
+[![Latest Version](https://poser.pugx.org/antonythorpe/silvershop-relatedproducts/v/stable)](https://packagist.org/packages/antonythorpe/silvershop-relatedproducts)
 [![Total Downloads](https://poser.pugx.org/antonythorpe/silvershop-relatedproducts/downloads)](https://packagist.org/packages/antonythorpe/silvershop-relatedproducts)
 [![License](https://poser.pugx.org/antonythorpe/silvershop-relatedproducts/license)](https://packagist.org/packages/antonythorpe/silvershop-relatedproducts)
 
